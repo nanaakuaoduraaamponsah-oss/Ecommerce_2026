@@ -1,3 +1,22 @@
+
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Assistance with organising individual order line items.
+ * - Suggestions for presenting item subtotals and order adjustments.
+ * - Assistance with displaying delivery fees and discounts.
+ *
+ * Independently developed:
+ * - Determining the information displayed for each order item.
+ * - Defining how order costs and adjustments are presented.
+ * - Establishing a reusable structure for order summaries.
+ * - Integrating the component into order and checkout pages.
+ */
+?>
+
 <?php foreach ($items as $i): ?>
 <div class="summary-row">
     <span><?= (int) $i['quantity'] ?> × <?= e($i['name']) ?>
