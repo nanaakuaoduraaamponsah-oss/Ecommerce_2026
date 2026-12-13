@@ -1,3 +1,22 @@
+
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Suggestions for organising the administrative dashboard.
+ * - Assistance with presenting order and sales statistics.
+ * - Suggestions for structuring the recent orders section.
+ *
+ * Independently developed:
+ * - Determining the key information administrators need to monitor.
+ * - Selecting the dashboard statistics to display.
+ * - Defining navigation to the administrative management sections.
+ * - Integrating the dashboard with the application's administrative data.
+ */
+?>
+
 <?php $section = 'dashboard'; include BASE_PATH . '/app/views/admin/_nav.php'; ?>
 
 <h1>Dashboard</h1>
