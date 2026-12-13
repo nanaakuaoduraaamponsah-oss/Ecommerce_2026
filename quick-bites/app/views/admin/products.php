@@ -1,3 +1,22 @@
+
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Assistance with organising the product management table.
+ * - Suggestions for presenting product prices and availability.
+ * - Suggestions for displaying administrative actions.
+ *
+ * Independently developed:
+ * - Determining the product information administrators should manage.
+ * - Defining how products are displayed and organised.
+ * - Establishing navigation to product creation and editing.
+ * - Integrating the page with product management functionality.
+ */
+?>
+
 <?php $section = 'products'; $menuTab = 'items'; include BASE_PATH . '/app/views/admin/_nav.php'; include BASE_PATH . '/app/views/admin/_menu_tabs.php'; ?>
 
 <div class="admin-head">
