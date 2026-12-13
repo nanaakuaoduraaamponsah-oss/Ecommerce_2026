@@ -1,3 +1,22 @@
+
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Assistance with structuring the reusable product card.
+ * - Suggestions for presenting product images, prices and categories.
+ * - Assistance with organising product action buttons.
+ *
+ * Independently developed:
+ * - Determining the product information displayed on each card.
+ * - Defining how customers access product details.
+ * - Establishing the product-to-cart interaction.
+ * - Integrating the component into the menu display.
+ */
+?>
+
 <article class="card">
 <a href="<?= url('/product?id=' . (int) $p['id']) ?>" class="card-link">
     <div class="card-img">
