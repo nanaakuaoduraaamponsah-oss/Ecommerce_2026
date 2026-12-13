@@ -1,3 +1,22 @@
+
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Assistance with structuring the reusable combo card.
+ * - Suggestions for presenting combo contents and savings.
+ * - Assistance with displaying combo pricing and availability.
+ *
+ * Independently developed:
+ * - Determining the information customers see about each combo.
+ * - Defining how combo contents and prices are presented.
+ * - Establishing the add-to-cart interaction.
+ * - Integrating the component into the menu display.
+ */
+?>
+
 <article class="card combo">
 <span class="badge badge-deal">
     Combo<?php if ($c['savings'] > 0): ?> · Save GH₵ <?= number_format($c['savings'], 2) ?><?php endif; ?>
