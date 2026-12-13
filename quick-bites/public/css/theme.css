@@ -1,5 +1,16 @@
-/* Quick Bites theme layer: loads AFTER style.css and only overrides looks.
-   Same palette (charcoal + amber + chili). Delete this file to go back. */
+/*
+ * AI Contribution: 80%
+ * Independent Contribution: 20%
+ *
+ * AI-assisted sections:
+ * - Implementing CSS theme variables and styling declarations.
+ * - Developing the colour and visual styling rules.
+ * - Applying consistent theme styling across the application.
+ *
+ * Independently developed:
+ * - Providing the desired colour scheme and visual direction.
+ * - Determining the overall appearance and branding requirements.
+ */
 
 /* ---------- Fonts (Google Fonts; falls back to system fonts if blocked) ---------- */
 @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Montserrat:wght@400;500;600;700&family=Poppins:wght@500;600&display=swap');
