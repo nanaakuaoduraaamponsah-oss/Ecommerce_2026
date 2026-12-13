@@ -1,3 +1,22 @@
+
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Suggestions for organising the registration form.
+ * - Assistance with presenting input requirements.
+ * - Suggestions for displaying validation messages.
+ *
+ * Independently developed:
+ * - Determining the information required during registration.
+ * - Defining the account creation form structure.
+ * - Establishing the registration fields and their requirements.
+ * - Integrating the page with the user registration process.
+ */
+?>
+
 <section class="form-box">
 <h1>Create your account</h1>
 <?php if ($error): ?><p class="error"><?= e($error) ?></p><?php endif; ?>
