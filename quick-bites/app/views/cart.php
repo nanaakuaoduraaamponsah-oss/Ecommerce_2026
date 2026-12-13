@@ -1,3 +1,23 @@
+
+<?php
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * - Assistance with organising cart items and their details.
+ * - Suggestions for displaying quantities and item subtotals.
+ * - Assistance with presenting cart totals and order adjustments.
+ * - Suggestions for handling empty cart and removal states.
+ *
+ * Independently developed:
+ * - Defining the shopping cart requirements.
+ * - Determining the information displayed for each cart item.
+ * - Establishing how customers review and modify their selections.
+ * - Integrating the cart with the checkout process.
+ */
+?>
+
 <h1>Your cart</h1>
 
 <?php if (!$items): ?>
