@@ -1,3 +1,23 @@
+
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Assistance with structuring the juice customisation interface.
+ * - Suggestions for presenting fruit selection and preparation options.
+ * - Assistance with organising the form elements.
+ *
+ * Independently developed:
+ * - Conceptualising the Juice Mix Studio feature.
+ * - Determining the available fruit, sweetness, ice and size options.
+ * - Defining the information customers should see when
+ *   customising their juice.
+ * - Integrating the page with the application's juice functionality.
+ */
+?>
+
 <h1>Juice Mix Studio</h1>
 <p class="muted-text">Pick up to <?= JuiceMix::MAX_FRUITS ?> fruits, make it yours, and give it a name.</p>
 
