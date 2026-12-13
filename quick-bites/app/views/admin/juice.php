@@ -1,3 +1,22 @@
+
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Assistance with organising the fruit management display.
+ * - Suggestions for presenting fruit prices and availability.
+ * - Assistance with structuring featured juice mix information.
+ *
+ * Independently developed:
+ * - Determining how administrators manage available fruits.
+ * - Defining the information displayed for each fruit.
+ * - Establishing navigation to fruit and featured mix management.
+ * - Integrating the page with the juice management functionality.
+ */
+?>
+
 <?php
 $section = 'products'; $menuTab = 'juice';
 include BASE_PATH . '/app/views/admin/_nav.php';
