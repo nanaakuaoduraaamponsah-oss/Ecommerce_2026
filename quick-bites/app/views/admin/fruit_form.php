@@ -1,3 +1,22 @@
+
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Suggestions for organising the fruit management form.
+ * - Assistance with presenting fruit details and pricing fields.
+ * - Suggestions for including the fruit colour selection field.
+ *
+ * Independently developed:
+ * - Determining the information required for each fruit.
+ * - Defining how administrators add and update fruit records.
+ * - Establishing the fruit pricing and availability requirements.
+ * - Integrating the form with fruit management functionality.
+ */
+?>
+
 <?php
 $section = 'products';
 include BASE_PATH . '/app/views/admin/_nav.php';
