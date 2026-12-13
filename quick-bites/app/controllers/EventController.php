@@ -1,4 +1,19 @@
 <?php
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * * - Assistance with structuring event booking controller methods and handling request inputs.
+ * * - Suggestions for date-availability checks, quote/deposit calculations, and validation errors.
+ * * - Assistance with passing booking details and history data to the event views.
+ *
+ * Independently developed:
+ * * - Defining catering request workflows across event types and standard, premium, and custom packages.
+ * * - Determining event details, guest counts, menu servings, and discount/deposit rules.
+ * * - Reviewing, integrating, and testing event booking functionality.
+ */
+<?php
 declare(strict_types=1);
 
 class EventController
