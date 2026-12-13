@@ -1,3 +1,22 @@
+
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Suggestions for organising the login form.
+ * - Assistance with displaying validation and error messages.
+ * - Suggestions for improving the form presentation.
+ *
+ * Independently developed:
+ * - Determining the login information required from customers.
+ * - Defining the authentication page structure.
+ * - Establishing navigation between login and registration.
+ * - Integrating the page with the authentication process.
+ */
+?>
+
 <section class="form-box">
 <h1>Welcome back</h1>
 <?php if ($error): ?><p class="error"><?= e($error) ?></p><?php endif; ?>
