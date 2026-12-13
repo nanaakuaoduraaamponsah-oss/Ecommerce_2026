@@ -7,7 +7,7 @@ The application is built with PHP and MySQL, using a Model–View–Controller (
 ## Links
 
 * **Live Server:** http://169.239.251.102:442/~akua.amponsah/ecommerce-class/quick-bites/
-* **YouTube Demo:**
+* **YouTube Demo:** https://youtu.be/Mz_DiIHBSOs
 
 ## Features
 
