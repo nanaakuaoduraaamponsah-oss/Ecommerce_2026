@@ -1,3 +1,23 @@
+
+<?php
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * - Assistance with organising individual order information.
+ * - Suggestions for presenting customer and delivery details.
+ * - Assistance with displaying order items and payment information.
+ * - Suggestions for presenting order status management controls.
+ *
+ * Independently developed:
+ * - Determining the information administrators need to review orders.
+ * - Defining how pickup and delivery details are displayed.
+ * - Establishing the order management requirements.
+ * - Integrating the page with the administrative order process.
+ */
+?>
+
 <?php $section = 'orders'; include BASE_PATH . '/app/views/admin/_nav.php'; ?>
 
 <div class="order-head">
