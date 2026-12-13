@@ -1,3 +1,22 @@
+
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Suggestions for structuring the shared website footer.
+ * - Assistance with organising the mobile navigation bar.
+ * - Suggestions for implementing active navigation indicators.
+ *
+ * Independently developed:
+ * - Determining the footer content and navigation links.
+ * - Defining the navigation options for different user roles.
+ * - Establishing how the footer and mobile navigation appear
+ *   across the application.
+ */
+?>
+
 </main>
 <footer class="site-footer">
 <p>&copy; <?= date('Y') ?> Quick Bites. Hot, fresh, fast.</p>
