@@ -1,3 +1,22 @@
+
+<?php
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * - Assistance with structuring the combo creation and editing form.
+ * - Suggestions for presenting product selection options.
+ * - Assistance with organising combo pricing and availability fields.
+ *
+ * Independently developed:
+ * - Determining the information required to create a combo.
+ * - Defining how products are selected and included in combos.
+ * - Establishing the combo management requirements.
+ * - Integrating the form with the combo management functionality.
+ */
+?>
+
 <?php
 $section = 'products';
 include BASE_PATH . '/app/views/admin/_nav.php';
