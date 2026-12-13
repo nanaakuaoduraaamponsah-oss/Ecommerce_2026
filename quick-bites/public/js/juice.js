@@ -1,3 +1,19 @@
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * - Assistance with implementing interactive fruit selection.
+ * - Suggestions for handling fruit selection limits.
+ * - Assistance with dynamically calculating juice prices.
+ * - Suggestions for updating the interface based on selected options.
+ *
+ * Independently developed:
+ * - Conceptualising the customised juice ordering feature.
+ * - Determining the fruit selection and preparation options.
+ * - Defining the expected pricing and customisation behaviour.
+ * - Reviewing and testing the juice customisation functionality.
+ */
 (function () {
   // Apply swatch colours (inline style attributes are blocked by our CSP; this is allowed)
   document.querySelectorAll('[data-bg]').forEach(function (el) {
