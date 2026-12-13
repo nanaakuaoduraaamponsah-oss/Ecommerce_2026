@@ -1,3 +1,21 @@
+
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Suggestions for organising the checkout form.
+ * - Assistance with the presentation of order summaries.
+ * - Suggestions for displaying pickup and delivery options.
+ *
+ * Independently developed:
+ * - Determining the information customers must provide.
+ * - Deciding the checkout page structure and user flow.
+ * - Selecting the information displayed in the order summary.
+ * - Integrating the page with the application's checkout process.
+ */
+?>
 <h1>Checkout</h1>
 <?php if ($error): ?><p class="error"><?= e($error) ?></p><?php endif; ?>
 
