@@ -1,3 +1,22 @@
+
+<?php
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * - Assistance with organising event booking details.
+ * - Suggestions for presenting booking items and quotation breakdowns.
+ * - Assistance with displaying booking status and deposit information.
+ *
+ * Independently developed:
+ * - Determining the booking information customers should access.
+ * - Defining how catering requests and their selected items are displayed.
+ * - Establishing how customers view booking progress.
+ * - Integrating the page with the booking management functionality.
+ */
+?>
+
 <p class="crumbs"><a href="<?= url('/bookings') ?>">&larr; All bookings</a></p>
 
 <div class="order-head">
