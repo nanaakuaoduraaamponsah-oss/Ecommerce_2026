@@ -1,3 +1,19 @@
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * - Assistance with implementing event form interactions.
+ * - Suggestions for dynamically calculating catering quotations.
+ * - Assistance with updating menu selections and serving information.
+ * - Suggestions for handling form validation and user feedback.
+ *
+ * Independently developed:
+ * - Defining the event booking requirements.
+ * - Determining the information used in catering calculations.
+ * - Establishing the expected behaviour of the event booking form.
+ * - Reviewing and testing the interactive functionality.
+ */
 (function () {
 var form = document.getElementById('event-form');
 if (!form) return;
