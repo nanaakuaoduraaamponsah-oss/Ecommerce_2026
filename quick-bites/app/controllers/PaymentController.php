@@ -1,4 +1,19 @@
 <?php
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * * - Assistance with structuring Paystack transaction initialisation, callback, and webhook handlers.
+ * * - Suggestions for signature verification, status checks, and payment error handling.
+ * * - Assistance with coordinating payment records and view responses.
+ *
+ * Independently developed:
+ * * - Defining order payment and eligible confirmed event-booking deposit workflows.
+ * * - Determining server-side verification requirements and payment state transitions.
+ * * - Reviewing, integrating, and testing payment processing end to end.
+ */
+<?php
 declare(strict_types=1);
 
 class PaymentController
