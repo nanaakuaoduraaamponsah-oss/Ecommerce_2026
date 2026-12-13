@@ -1,3 +1,18 @@
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * - Assistance with implementing the interactive wheel behaviour.
+ * - Suggestions for handling wheel interactions and selection logic.
+ * - Assistance with structuring the JavaScript functionality.
+ *
+ * Independently developed:
+ * - Determining the purpose and expected behaviour of the wheel.
+ * - Defining how the wheel fits into the Quick Bites experience.
+ * - Establishing the intended user interaction.
+ * - Reviewing and testing the functionality.
+ */
 (() => {
 const root = document.querySelector('[data-wheel]');
 if (!root) return;
