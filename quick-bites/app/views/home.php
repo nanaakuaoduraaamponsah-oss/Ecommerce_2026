@@ -1,3 +1,22 @@
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Suggestions for organising the homepage content.
+ * - Assistance with structuring product and promotional sections.
+ * - Suggestions for presenting available products.
+ *
+ * Independently developed:
+ * - Defining the purpose and content of the homepage.
+ * - Determining the information customers should see first.
+ * - Deciding how customers should navigate to the different services.
+ * - Reviewing and integrating the homepage into the application.
+ */
+?>
+
+
 <?php $u = current_user(); ?>
 <section class="landing">
     <p class="eyebrow">
