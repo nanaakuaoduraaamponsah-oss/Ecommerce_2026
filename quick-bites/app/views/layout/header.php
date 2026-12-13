@@ -1,3 +1,23 @@
+
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Assistance with structuring the shared website header.
+ * - Suggestions for organising navigation links.
+ * - Assistance with displaying user-specific navigation options.
+ * - Suggestions for integrating shared stylesheets.
+ *
+ * Independently developed:
+ * - Determining the website's navigation structure.
+ * - Defining the customer and administrator navigation options.
+ * - Establishing the shared layout requirements.
+ * - Integrating the header across the application pages.
+ */
+?>
+
 <?php $cartCount = Cart::count(); $flash = pull_flash(); $u = current_user(); $isAdmin = $u && $u['role'] === 'admin'; ?>
 <!DOCTYPE html>
 <html lang="en">
