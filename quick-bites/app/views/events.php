@@ -1,3 +1,24 @@
+
+<?php
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * - Assistance with structuring the event catering request form.
+ * - Suggestions for presenting event types and booking information.
+ * - Assistance with organising menu and serving selections.
+ * - Suggestions for displaying quotation and pricing information.
+ *
+ * Independently developed:
+ * - Defining the event catering booking requirements.
+ * - Determining the information customers provide about their events.
+ * - Establishing the menu selection and guest information requirements.
+ * - Deciding how customers review their catering requests.
+ * - Integrating the page with the event booking process.
+ */
+?>
+
 <h1>Event bookings</h1>
 <p class="muted-text">Weddings, funerals, school events, corporate functions and parties.
 Build your package, see your estimate instantly, then request your date.</p>
