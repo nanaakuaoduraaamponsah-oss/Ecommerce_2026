@@ -37,10 +37,11 @@ class AuthController
             return;
         }
 
-        $id = User::create($name, $email, $phone, $password);
-        $this->startSession(['id' => $id, 'name' => $name, 'email' => $email, 'role' => 'customer']);
-        flash('success', 'Welcome to Quick Bites, ' . explode(' ', $name)[0] . '!');
-        redirect(pull_return());
+        User::create($name, $email, $phone, $password);
+        // Don't log them in automatically - send them to the login page.
+        // (return_to is left in the session, so after logging in they still land where they were.)
+        flash('success', 'Account created! Please log in to continue, ' . explode(' ', $name)[0] . '.');
+        redirect('/login');
     }
 
     public function showLogin(): void
