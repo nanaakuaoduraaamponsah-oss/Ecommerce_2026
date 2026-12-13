@@ -1,3 +1,22 @@
+
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Suggestions for organising the order history layout.
+ * - Assistance with presenting order dates and status labels.
+ * - Suggestions for displaying order totals.
+ *
+ * Independently developed:
+ * - Determining how customers access previous orders.
+ * - Selecting the information displayed for each order.
+ * - Establishing navigation to individual order details.
+ * - Integrating the page with customer order records.
+ */
+?>
+
 <h1>My orders</h1>
 
 <?php if (!$orders): ?>
