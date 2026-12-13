@@ -1,3 +1,23 @@
+
+<?php
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * - Assistance with organising individual order details.
+ * - Suggestions for presenting order items and payment information.
+ * - Assistance with displaying order progress and fulfilment status.
+ * - Suggestions for presenting available payment actions.
+ *
+ * Independently developed:
+ * - Determining the information customers need when viewing an order.
+ * - Defining how pickup and delivery information is presented.
+ * - Establishing the order status and payment information display.
+ * - Integrating the page with the order and payment processes.
+ */
+?>
+
 <?php
 $paid   = (int) $order['paid'] === 1;
 $open   = !in_array($order['status'], ['completed', 'cancelled'], true);
