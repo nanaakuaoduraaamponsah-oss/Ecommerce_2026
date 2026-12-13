@@ -1,3 +1,23 @@
+
+<?php
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * - Assistance with organising detailed event booking information.
+ * - Suggestions for presenting customer, venue and event details.
+ * - Assistance with displaying selected catering items and quotations.
+ * - Suggestions for presenting booking status and deposit controls.
+ *
+ * Independently developed:
+ * - Determining the information administrators need to review bookings.
+ * - Defining how event requirements and customer information are displayed.
+ * - Establishing the booking review and management workflow.
+ * - Integrating the page with the event booking management process.
+ */
+?>
+
 <?php $section = 'bookings'; include BASE_PATH . '/app/views/admin/_nav.php'; ?>
 
 <div class="order-head">
