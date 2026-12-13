@@ -1,3 +1,20 @@
+
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Assistance with structuring the administrative navigation.
+ * - Suggestions for implementing active navigation states.
+ *
+ * Independently developed:
+ * - Determining the administrative navigation sections.
+ * - Defining the links available to administrators.
+ * - Integrating the navigation with the administrative pages.
+ */
+?>
+
 <?php $section = $section ?? ''; ?>
 <nav class="admin-nav">
 <a href="<?= url('/admin') ?>" class="<?= $section === 'dashboard' ? 'active' : '' ?>">Dashboard</a>
