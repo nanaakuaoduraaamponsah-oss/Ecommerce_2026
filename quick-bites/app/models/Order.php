@@ -1,4 +1,21 @@
 <?php
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * - Assistance with structuring SQL queries and database methods.
+ * - Suggestions for retrieving and organising order records.
+ * - Assistance with implementing database transactions
+ *   and handling order items.
+ *
+ * Independently developed:
+ * - Defining the required order data and database operations.
+ * - Determining the relationship between orders and order items.
+ * - Establishing the order creation and retrieval requirements.
+ * - Reviewing and testing database operations.
+ */
+
 declare(strict_types=1);
 
 class Order
