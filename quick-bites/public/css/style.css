@@ -1,4 +1,20 @@
 
+/*
+ * AI Contribution: 80%
+ * Independent Contribution: 20%
+ *
+ * AI-assisted sections:
+ * - Writing the CSS rules and styling declarations.
+ * - Implementing page layouts and responsive design.
+ * - Styling buttons, forms, navigation and reusable components.
+ * - Refining spacing, typography and visual consistency.
+ *
+ * Independently developed:
+ * - Providing the initial design concept and visual direction.
+ * - Selecting the desired colour palette and overall appearance.
+ * - Identifying the desired layout and presentation of the website.
+ */
+
 :root {
   --bg: #141414;          /* Rich Charcoal / Asphalt */
   --card: #1F1F1F;        /* Card surfaces */
