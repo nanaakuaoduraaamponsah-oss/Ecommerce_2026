@@ -1,3 +1,22 @@
+
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Suggestions for organising the product creation form.
+ * - Assistance with structuring product input fields.
+ * - Suggestions for presenting image upload functionality.
+ *
+ * Independently developed:
+ * - Determining the information required for each product.
+ * - Defining the product creation and editing requirements.
+ * - Selecting the fields administrators use to manage products.
+ * - Integrating the form with product management operations.
+ */
+?>
+
 <?php
 $section = 'products';
 include BASE_PATH . '/app/views/admin/_nav.php';
