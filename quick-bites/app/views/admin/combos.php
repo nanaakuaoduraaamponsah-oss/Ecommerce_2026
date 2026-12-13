@@ -1,3 +1,22 @@
+
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Assistance with organising the combo management display.
+ * - Suggestions for presenting combo prices and availability.
+ * - Assistance with structuring administrative action links.
+ *
+ * Independently developed:
+ * - Determining how combo packages should be managed.
+ * - Selecting the information displayed for each combo.
+ * - Defining how administrators access combo creation and editing.
+ * - Integrating the page with combo management functionality.
+ */
+?>
+
 <?php
 $section = 'products'; $menuTab = 'combos';
 include BASE_PATH . '/app/views/admin/_nav.php';
