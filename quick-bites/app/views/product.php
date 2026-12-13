@@ -1,3 +1,22 @@
+
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Suggestions for organising product information.
+ * - Assistance with structuring the product details layout.
+ * - Suggestions for presenting product selection options.
+ *
+ * Independently developed:
+ * - Determining the information displayed for each product.
+ * - Deciding how customers interact with product options.
+ * - Establishing the product-to-cart interaction.
+ * - Integrating the page with the product browsing process.
+ */
+?>
+
 <p class="crumbs"><a href="<?= url('/menu') ?>">&larr; Back to menu</a></p>
 
 <section class="detail">
