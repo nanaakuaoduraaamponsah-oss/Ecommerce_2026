@@ -1,3 +1,22 @@
+
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Assistance with structuring the reusable order table.
+ * - Suggestions for presenting order status and payment information.
+ * - Assistance with formatting customer and order details.
+ *
+ * Independently developed:
+ * - Determining the order information displayed to administrators.
+ * - Defining the table columns and management actions.
+ * - Establishing the reusable structure for displaying orders.
+ * - Integrating the component with the administrative order pages.
+ */
+?>
+
 <?php if (!$orders): ?>
 <p class="muted-text">No orders here.</p>
 <?php else: ?>
