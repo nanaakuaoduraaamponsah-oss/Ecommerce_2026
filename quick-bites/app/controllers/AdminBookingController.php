@@ -1,4 +1,18 @@
 <?php
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * * - Assistance with structuring admin booking management methods and status update handlers.
+ * * - Suggestions for validation checks and preparing booking records for admin views.
+ *
+ * Independently developed:
+ * * - Enforcing administrator role access and booking review/confirmation rules.
+ * * - Defining how booking statuses and deposit controls are managed.
+ * * - Reviewing, integrating, and testing admin event booking workflows.
+ */
+<?php
 declare(strict_types=1);
 
 class AdminBookingController
