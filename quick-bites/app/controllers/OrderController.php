@@ -1,4 +1,23 @@
 <?php
+
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * - Assistance with structuring controller methods and handling
+ *   request data.
+ * - Suggestions for input validation and error handling.
+ * - Assistance with coordinating database operations and
+ *   preparing data for the relevant views.
+ *
+ * Independently developed:
+ * - Defining the order processing requirements and workflow.
+ * - Determining the information required during checkout.
+ * - Deciding how pickup and delivery orders should be handled.
+ * - Reviewing, integrating and testing the controller functionality.
+ */
+
 declare(strict_types=1);
 
 class OrderController
