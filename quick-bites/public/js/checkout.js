@@ -1,4 +1,18 @@
-// Checkout page: shows/hides the address field and keeps "Total to pay" up to date.
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Assistance with JavaScript syntax and event handling.
+ * - Suggestions for updating checkout information dynamically.
+ *
+ * Independently developed:
+ * - Defining the checkout interactions.
+ * - Determining when the delivery address should be displayed.
+ * - Establishing how the order total should respond
+ *   to the selected fulfilment method.
+ * - Testing the interactions with the checkout form.
+ */
 (function () {
     var box = document.querySelector('.checkout');
     var form = document.querySelector('.checkout-form');
