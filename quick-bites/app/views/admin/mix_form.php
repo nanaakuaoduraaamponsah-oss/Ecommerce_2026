@@ -1,3 +1,22 @@
+
+<?php
+/*
+ * AI Contribution: 40%
+ * Independent Contribution: 60%
+ *
+ * AI-assisted sections:
+ * - Assistance with organising the featured juice mix form.
+ * - Suggestions for presenting fruit selection options.
+ * - Assistance with structuring the mix creation and editing interface.
+ *
+ * Independently developed:
+ * - Determining how featured juice blends should be managed.
+ * - Defining the fruit selection requirements for each blend.
+ * - Establishing the information administrators provide when creating blends.
+ * - Integrating the form with juice mix management functionality.
+ */
+?>
+
 <?php
 $section = 'products';
 include BASE_PATH . '/app/views/admin/_nav.php';
