@@ -1,3 +1,22 @@
+
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Suggestions for organising the booking history layout.
+ * - Assistance with presenting booking dates and statuses.
+ * - Suggestions for displaying booking summaries.
+ *
+ * Independently developed:
+ * - Determining how customers access their previous bookings.
+ * - Selecting the booking information displayed.
+ * - Defining how customers navigate to individual booking details.
+ * - Integrating the page with customer booking records.
+ */
+?>
+
 <div class="admin-head">
 <h1>My bookings</h1>
 <a href="<?= url('/events') ?>" class="btn">+ New booking</a>
