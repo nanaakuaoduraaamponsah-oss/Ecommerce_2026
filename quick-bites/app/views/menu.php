@@ -1,3 +1,23 @@
+
+<?php
+/*
+ * AI Contribution: 30%
+ * Independent Contribution: 70%
+ *
+ * AI-assisted sections:
+ * - Assistance with organising product and combo displays.
+ * - Suggestions for implementing category filter presentation.
+ * - Assistance with structuring the menu layout.
+ *
+ * Independently developed:
+ * - Determining how products and combos should be presented.
+ * - Defining the menu categories and browsing experience.
+ * - Deciding how customers access individual product details.
+ * - Integrating the menu with the shopping cart functionality.
+ */
+?>
+
+
 <h1>Our Menu</h1>
 
 <div class="filters">
